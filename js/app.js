@@ -1,3 +1,4 @@
+// Projet Atlas Mondial fini avec succès !
 // ===== Sélection des éléments du DOM =====
 const form = document.getElementById('search-form');
 const input = document.getElementById('country-input');
